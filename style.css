@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body, html{
+    height: 100%;
+}
+
+body{
+    background-color: rgb(248, 243, 206);
+    display: flex;
+    justify-content: center;
+}
+div{
+    height: 70px;
+    width: 200px;
+    border: 0.5px solid rgb(255, 206, 255);
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 60px;
+    background-color: rgb(175, 253, 227);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+a{
+   text-decoration: none;
+   color: rgb(83, 55, 91);
+   font-size: 25px;
+   font-style: italic;
+}
